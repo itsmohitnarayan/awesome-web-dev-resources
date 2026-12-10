@@ -302,6 +302,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Swagger](https://swagger.io/) - Simplify API development for users, teams, and enterprises with the Swagger open source and professional toolset.
 - [RapidAPI](https://rapidapi.com/) - Find and connect to thousands of APIs.
 - [CurlShot](https://curlshot.com/) - Screenshot API that turns a URL or raw HTML into PNG, JPEG, WebP or PDF over a single HTTP request, with a free plan.
+- [Free LLM API Hub](https://freellmapihub.com/) - Open, dated list of LLM APIs with a free tier or trial credits, with a free no-auth JSON API of the data.
 
 ## Databases
 
@@ -407,6 +408,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Coolify](https://coolify.io/) - A Open-Source Cheap Alternative to Web hosting.
 - [Shipvela](https://shipvela.com/) - Host React, Vite and static websites from GitHub or a CLI, with custom domains and managed HTTPS.
 - [deed.page](https://deed.page/) - Static hosting built for AI agents: publish a page with one HTTP PUT or an MCP call and get a live `<slug>.deed.page` URL, no signup on the free plan.
+- [VPS Host Review](https://vpshostreview.com/) - Independent VPS hosting review site with customer reviews and benchmark comparisons.
 
 ## Learning Platforms
 

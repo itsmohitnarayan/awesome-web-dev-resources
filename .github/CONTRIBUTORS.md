@@ -6,3 +6,5 @@
 - [ViggoZ](https://github.com/ViggoZ)
 - [@xlinesoft](https://github.com/xlinesoft)
 - [Syed Wajahat Attari](https://github.com/syedwajahattari)
+- [VPS Host Review](https://github.com/vpshostreview)
+- [Paco Cartones](https://github.com/pacocartones)
