@@ -423,6 +423,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Frontend Masters](https://frontendmasters.com/)
 - [Egghead.io](https://egghead.io/)
 - [Treehouse](https://teamtreehouse.com/)
+- [Swavent Guides](https://swavent.com/en/guides) - Practical step-by-step Shopify guides on development, speed, SEO and store setup. (Disclosure: this is my own site.)
 
 ## Contributing
 
