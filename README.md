@@ -293,6 +293,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Docusaurus](https://docusaurus.io/) - Easy to maintain open source documentation websites.
 - [Sapper](https://sapper.svelte.dev/) - The Next.js of Svelte.
 - [Gridsome](https://gridsome.org/) - Vue-powered static site generator.
+- [PzzaDocs](https://docs.pzza.works/) - MDX documentation framework for Next.js with search, Mermaid, KaTeX and llms.txt output.
 
 ## APIs
 
