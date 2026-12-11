@@ -7,3 +7,4 @@
 - [@xlinesoft](https://github.com/xlinesoft)
 - [VPS Host Review](https://github.com/vpshostreview)
 - [Paco Cartones](https://github.com/pacocartones)
+- [pzzaworks](https://github.com/pzzaworks)
