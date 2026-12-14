@@ -8,3 +8,4 @@
 - [VPS Host Review](https://github.com/vpshostreview)
 - [Paco Cartones](https://github.com/pacocartones)
 - [pzzaworks](https://github.com/pzzaworks)
+- [Akii Technologies](https://github.com/akii-technologies)

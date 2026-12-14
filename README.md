@@ -317,6 +317,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 ## Performance Optimization
 
 - [Lighthouse](https://developers.google.com/web/tools/lighthouse) - Improve the quality of your web apps.
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for checking crawlability, broken links and Core Web Vitals when PageSpeed data is available. Requires Claude Code.
 - [Webpack](https://webpack.js.org/) - A static module bundler for modern JavaScript applications.
 - [Rollup](https://rollupjs.org/) - A module bundler for JavaScript.
 - [Parcel](https://parceljs.org/) - A zero-configuration build tool for the web.
