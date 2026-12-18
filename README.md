@@ -121,6 +121,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Autoprefixer](https://autoprefixer.github.io) - Autoprefixer is a PostCSS plugin which parses your CSS and adds vendor prefixes.
 - [CSS Formatter](https://www.cleancss.com/css-beautify/) - Online CSS Formatter, CSS Beautifier.
 - [Codrops](https://tympanus.net/codrops/) - Creative front-end resources and inspiration.
+- [WarpImage SVG Displacement Map Generator](https://warpimage.com/dev/displacement-map-generator) - Preview displacement effects and copy the SVG filter markup.
 
 ## Icons
 - [Ionicons](https://ionicons.com) - Open-Sourced and MIT licensed icon pack.
@@ -305,6 +306,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [CurlShot](https://curlshot.com/) - Screenshot API that turns a URL or raw HTML into PNG, JPEG, WebP or PDF over a single HTTP request, with a free plan.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open, dated list of LLM APIs with a free tier or trial credits, with a free no-auth JSON API of the data.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 6 read-only tools), 5 installable `SKILL.md` skills, and 41 free clinical & nutrition calculators (37 stateless endpoints) across a 15-language medical directory.
+- [Magic Hour API](https://docs.magichour.ai/) - REST API and official SDKs (Node, Python, Go, Rust) for integrating AI video, image, and audio generation and editing into web applications, with free signup credits.
 
 ## Databases
 
