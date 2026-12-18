@@ -96,6 +96,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [HTML Entity](https://css-tricks.com/snippets/html/glyphs/) - HTML Entity Reference by CSS-Tricks.
 - [HTML Shark](https://html-shark.com) - Smart moves and dirty tricks for coding websites, effects and elements in HTML.
 - [ReadyTools HTML Structure Generator](https://www.readytools.co/code-hub/html-structure/) - Generate HTML Structures in seconds.
+- [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) - Generate zero-CLS HTML5 video and click-to-play Lite facade embeds in HTML, React, Next.js, and Tailwind while comparing iframe Core Web Vitals payload.
 
 
 ## CSS
