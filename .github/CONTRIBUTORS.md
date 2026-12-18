@@ -9,3 +9,4 @@
 - [Paco Cartones](https://github.com/pacocartones)
 - [pzzaworks](https://github.com/pzzaworks)
 - [runshouse](https://github.com/runshouse)
+- [Jerry Liang](https://github.com/JerryLiang)
