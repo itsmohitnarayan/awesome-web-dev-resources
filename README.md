@@ -121,6 +121,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Autoprefixer](https://autoprefixer.github.io) - Autoprefixer is a PostCSS plugin which parses your CSS and adds vendor prefixes.
 - [CSS Formatter](https://www.cleancss.com/css-beautify/) - Online CSS Formatter, CSS Beautifier.
 - [Codrops](https://tympanus.net/codrops/) - Creative front-end resources and inspiration.
+- [WarpImage SVG Displacement Map Generator](https://warpimage.com/dev/displacement-map-generator) - Preview displacement effects and copy the SVG filter markup.
 
 ## Icons
 - [Ionicons](https://ionicons.com) - Open-Sourced and MIT licensed icon pack.
