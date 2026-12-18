@@ -305,6 +305,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [RapidAPI](https://rapidapi.com/) - Find and connect to thousands of APIs.
 - [CurlShot](https://curlshot.com/) - Screenshot API that turns a URL or raw HTML into PNG, JPEG, WebP or PDF over a single HTTP request, with a free plan.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open, dated list of LLM APIs with a free tier or trial credits, with a free no-auth JSON API of the data.
+- [Magic Hour API](https://docs.magichour.ai/) - REST API and official SDKs (Node, Python, Go, Rust) for integrating AI video, image, and audio generation and editing into web applications, with free signup credits.
 
 ## Databases
 
