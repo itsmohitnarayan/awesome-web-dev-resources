@@ -2,6 +2,7 @@
 
 - [Stefan Mitrovic](https://github.com/stefanautomateed)
 - [Serghei Pogor](https://github.com/SergiuPogor)
+- [LanternW](https://github.com/LanternW)
 - [f-o-x11](https://github.com/f-o-x11)
 - [ViggoZ](https://github.com/ViggoZ)
 - [@xlinesoft](https://github.com/xlinesoft)
