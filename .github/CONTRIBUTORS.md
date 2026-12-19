@@ -12,3 +12,4 @@
 - [pluginmd](https://github.com/pluginmd)
 - [runshouse](https://github.com/runshouse)
 - [Jerry Liang](https://github.com/JerryLiang)
+- [snapshrink-tools](https://github.com/snapshrink-tools)
