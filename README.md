@@ -141,6 +141,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Bootstrap Icons](https://icons.getbootstrap.com) - Official open source SVG icon library for Bootstrap.
 - [Fontisto Icons](https://www.fontisto.com) - Fontisto is an extensive collection of web icons for web designers and developers.
 - [APPLORE App Icon Generator](https://applore.app/app-icon-generator) - Export favicon, PWA, iOS and Android icon sizes from one image, free in the browser.
+- [SnapShrink](https://snapshrink-tools.pages.dev) - Convert PNG to a multi-size favicon.ico (16/32/48 px), make 180×180 Apple Touch Icons, and batch-compress or resize images in the browser.
 
 ## Online Compilers & IDE
 - [CodeVania](https://codevania.com/)
