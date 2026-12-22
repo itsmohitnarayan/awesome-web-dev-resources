@@ -201,6 +201,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Learn JavaScript](https://learnjavascript.online/) - Learn JavaScript for free.
 - [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/) - A growing collection of documentation about the most quirky parts of JavaScript.
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) - A mostly reasonable approach to JavaScript.
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Explore a JavaScript canvas animation and inspect the WGSL shaders that draw clouds and lightning.
 
 ### Languages & Frameworks
 
