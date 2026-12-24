@@ -329,6 +329,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Parcel](https://parceljs.org/) - A zero-configuration build tool for the web.
 - [Gulp](https://gulpjs.com/)
 - [Grunt](https://gruntjs.com/)
+- [iOnlineTools Image Compressor](https://ionlinetools.com/image-compressor) - Reduce image file size in the browser before deploying a web page, without uploading the source file.
 
 ## Web Components
 
