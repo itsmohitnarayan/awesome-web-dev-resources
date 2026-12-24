@@ -201,6 +201,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Learn JavaScript](https://learnjavascript.online/) - Learn JavaScript for free.
 - [JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/) - A growing collection of documentation about the most quirky parts of JavaScript.
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) - A mostly reasonable approach to JavaScript.
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Explore a JavaScript canvas animation and inspect the WGSL shaders that draw clouds and lightning.
 
 ### Languages & Frameworks
 
@@ -309,6 +310,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Free LLM API Hub](https://freellmapihub.com/) - Open, dated list of LLM APIs with a free tier or trial credits, with a free no-auth JSON API of the data.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 6 read-only tools), 5 installable `SKILL.md` skills, and 41 free clinical & nutrition calculators (37 stateless endpoints) across a 15-language medical directory.
 - [Magic Hour API](https://docs.magichour.ai/) - REST API and official SDKs (Node, Python, Go, Rust) for integrating AI video, image, and audio generation and editing into web applications, with free signup credits.
+- [Seedance Video API](https://docs.acedata.cloud/en/guides/seedance/seedance_videos) - Metered REST API for text or reference-image video generation, with task IDs for asynchronous lookup in a web app.
 
 ## Databases
 
@@ -416,6 +418,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Shipvela](https://shipvela.com/) - Host React, Vite and static websites from GitHub or a CLI, with custom domains and managed HTTPS.
 - [deed.page](https://deed.page/) - Static hosting built for AI agents: publish a page with one HTTP PUT or an MCP call and get a live `<slug>.deed.page` URL, no signup on the free plan.
 - [VPS Host Review](https://vpshostreview.com/) - Independent VPS hosting review site with customer reviews and benchmark comparisons.
+- [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting (Java and Bedrock) with a Pterodactyl panel and a 7-day free test server; code PEPEHOST10 adds 10% to every top-up.
 
 ## Learning Platforms
 

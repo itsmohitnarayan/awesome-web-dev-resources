@@ -14,3 +14,6 @@
 - [runshouse](https://github.com/runshouse)
 - [Jerry Liang](https://github.com/JerryLiang)
 - [luobo656](https://github.com/luobo656)
+- [Ivan Richter](https://github.com/IvanRichter)
+- [Ace Data Cloud Dev](https://github.com/acedatacloud-dev)
+- [PepeHost](https://github.com/pepehostpl)
