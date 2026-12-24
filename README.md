@@ -309,6 +309,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Free LLM API Hub](https://freellmapihub.com/) - Open, dated list of LLM APIs with a free tier or trial credits, with a free no-auth JSON API of the data.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 6 read-only tools), 5 installable `SKILL.md` skills, and 41 free clinical & nutrition calculators (37 stateless endpoints) across a 15-language medical directory.
 - [Magic Hour API](https://docs.magichour.ai/) - REST API and official SDKs (Node, Python, Go, Rust) for integrating AI video, image, and audio generation and editing into web applications, with free signup credits.
+- [Seedance Video API](https://docs.acedata.cloud/en/guides/seedance/seedance_videos) - Metered REST API for text or reference-image video generation, with task IDs for asynchronous lookup in a web app.
 
 ## Databases
 

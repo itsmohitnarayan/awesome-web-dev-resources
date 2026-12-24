@@ -13,4 +13,5 @@
 - [pluginmd](https://github.com/pluginmd)
 - [runshouse](https://github.com/runshouse)
 - [Jerry Liang](https://github.com/JerryLiang)
+- [Ace Data Cloud Dev](https://github.com/acedatacloud-dev)
 - [PepeHost](https://github.com/pepehostpl)
