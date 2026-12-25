@@ -383,6 +383,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Snyk](https://snyk.io/) - Continuously find and fix vulnerabilities.
 - [Helmet](https://helmetjs.github.io/) - Help secure Express apps with various HTTP headers.
 - [Content Security Policy](https://content-security-policy.com/) - Prevents a wide range of attacks, including Cross-Site Scripting (XSS) and data injection attacks.
+- [RedactMint](https://redactmint.pages.dev/) - Browser-only PII, API key, and secret redactor for sanitizing logs, JSON payloads, and AI prompts locally with zero uploads.
 
 ## Testing
 
