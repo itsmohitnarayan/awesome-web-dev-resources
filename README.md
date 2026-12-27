@@ -362,6 +362,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Jenkins](https://www.jenkins.io/) - The leading open source automation server.
 - [GitLab CI](https://docs.gitlab.com/ee/ci/) - Continuous Integration, Continuous Delivery, and Continuous Deployment.
 - [Bitbucket Pipelines](https://bitbucket.org/product/features/pipelines) - Integrated CI/CD for Bitbucket Cloud that's trivial to set up, automating your code from test to production.
+- [ZeroLog Pipeline Converter](https://pipeline-converter.zerolog.ch/) - Open-source (MIT) browser WebAssembly and CLI tool for converting CI/CD configs across 12 platforms with DAG preview and security checks.
 
 ## Static Analysis
 
