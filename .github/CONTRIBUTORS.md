@@ -17,6 +17,7 @@
 - [Ivan Richter](https://github.com/IvanRichter)
 - [Ace Data Cloud Dev](https://github.com/acedatacloud-dev)
 - [PepeHost](https://github.com/pepehostpl)
+- [Shmuel Hizmi](https://github.com/shmuelhizmi)
 - [ZeroLog](https://github.com/ZeroLogAdminCH)
 - [AL Global Tech](https://github.com/al-global-tech)
 - [Keplerrrrrrrr](https://github.com/Keplerrrrrrrr)
