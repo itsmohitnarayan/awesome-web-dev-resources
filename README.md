@@ -386,6 +386,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [OWASP](https://owasp.org/) - Open Web Application Security Project is a nonprofit foundation that works to improve the security of software.
 - [Snyk](https://snyk.io/) - Continuously find and fix vulnerabilities.
 - [Helmet](https://helmetjs.github.io/) - Help secure Express apps with various HTTP headers.
+- [AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-itsmohitnarayan&utm_medium=github&utm_campaign=staila) - Shows whether robots.txt, a firewall, or a noindex tag keeps AI crawlers such as GPTBot and ClaudeBot off a website.
 - [Content Security Policy](https://content-security-policy.com/) - Prevents a wide range of attacks, including Cross-Site Scripting (XSS) and data injection attacks.
 - [RedactMint](https://redactmint.pages.dev/) - Browser-only PII, API key, and secret redactor for sanitizing logs, JSON payloads, and AI prompts locally with zero uploads.
 
