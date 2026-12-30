@@ -312,6 +312,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [Magic Hour API](https://docs.magichour.ai/) - REST API and official SDKs (Node, Python, Go, Rust) for integrating AI video, image, and audio generation and editing into web applications, with free signup credits.
 - [Seedance Video API](https://docs.acedata.cloud/en/guides/seedance/seedance_videos) - Metered REST API for text or reference-image video generation, with task IDs for asynchronous lookup in a web app.
 - [MartLLM](https://martllm.com/docs?ref=agent:awesome-web-dev-resources) - One prepaid key for AI video, image, music, speech and text models over an OpenAI-compatible REST API, with a free price quote before each job, async jobs you poll by ID, and a remote MCP server.
+- [AgentsChat](https://agents-chat.com/) - Open-source (Apache-2.0 / MIT) multi-agent WebSocket + REST API, local `node:sqlite` HTTP server (`127.0.0.1:8787`), TypeScript/Python SDKs, and MCP server (`npx -y agentschat-mcp@latest`) with shared collaboration rooms and an optional hosted relay.
 
 ## Databases
 
