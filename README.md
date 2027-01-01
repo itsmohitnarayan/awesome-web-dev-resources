@@ -107,6 +107,7 @@ Welcome to the awesome web development resources list! This repository aims to p
 - [CSS3 Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) - CSS reference by MDN.
 - [CSS Reference](https://cssreference.io) - A free visual guide to CSS.
 - [CSS Layout](https://csslayout.io) - A collection of popular layouts and patterns made with CSS.
+- [CSS Columns Generator](https://codingwithagents.io/tools/css/columns/) - Generate multi-column layout CSS with adjustable column count, gap, and rule.
 - [Modern CSS Solutions](https://moderncss.dev) - A series examining modern CSS solutions to problems.
 - [CSS Diner](https://flukeout.github.io) - A fun game to help you learn and practice CSS selectors.
 - [Flexbox Froggy](https://flexboxfroggy.com) - A game that helps you to learn CSS Flex.
