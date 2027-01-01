@@ -23,3 +23,4 @@
 - [Keplerrrrrrrr](https://github.com/Keplerrrrrrrr)
 - [oleger173](https://github.com/oleger173)
 - [swswordholy-tech](https://github.com/swswordholy-tech)
+- [Coding with Agents](https://github.com/codingwithagentsio)
